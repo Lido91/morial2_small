@@ -1,0 +1,6 @@
+results_moirai2/
+data_processed/
+__pycache__/
+*.pyc
+*.log
+.swp

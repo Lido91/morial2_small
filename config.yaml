@@ -1,0 +1,40 @@
+# Data pre-processing
+
+downsample_ratio: 4
+normalization: 'min_max'
+
+# Evaluation Method
+
+methodology: 'leave_one_out'
+
+# Data Path
+
+dataset_path: '/data/ywu/ppg_benchmark_dataset/classification/stanford_dataset/'
+resample: False
+resample_num: 1000
+
+
+# Model Config
+
+model_path: 'Salesforce/moirai-2.0-R-small'
+
+task_name: 'classification'    #classification or regression
+n_channels: 1
+num_class: 2
+weight: [1, 1]
+freeze_encoder: False
+freeze_embedder: False
+
+# Training Config
+
+dropout: 0.5
+lr: 0.0001
+num_epochs: 200
+output_dir: 'results_moirai2/ppg_benchmark_dataset/classification/stanford_dataset/'
+weight_decay: 0.001
+batch_size: 64
+scheduler_step_size: 20
+scheduler_gamma: 0.9
+save_model: False
+
+  
